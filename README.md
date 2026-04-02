@@ -1,5 +1,7 @@
 # Mouthwash Market — Global Industry Intelligence Report
 
+<img width="1920" height="1080" alt="Mouthwash Market (2)" src="https://github.com/user-attachments/assets/e1bcbc84-2ac5-4922-a7cd-604960ddd635" />
+
 The global mouthwash market is transitioning from a supplementary hygiene category into a core preventive oral care segment. This transformation is driven by rising oral health awareness, product innovation, and expanding retail and digital distribution networks. Investors and B2B supply chain stakeholders are increasingly viewing the market as a resilient consumer health segment with consistent demand across economic cycles. However, profitability depends on managing input cost volatility, regulatory complexity, and competitive pressure from integrated oral care solutions. 
 
 According to the analysis of Next Move Strategy Consulting, the market value of **[Mouthwash Market]([url](https://www.nextmsc.com/report/mouthwash-market-hc3818))** is projected to reach **USD 13.87 billion** by 2030, growing at a **CAGR of 6.8%.**
